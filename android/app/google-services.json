@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "413296814718",
+    "project_id": "tugaspbp-7acbb",
+    "storage_bucket": "tugaspbp-7acbb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413296814718:android:5c9b66b1470d7b7ef4462f",
+        "android_client_info": {
+          "package_name": "MahasiwaApp.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlyHDst17TG-TKvhxAlB6ZIBtpF7djs6U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413296814718:android:e6389bbbc954f146f4462f",
+        "android_client_info": {
+          "package_name": "appmahasiswa.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlyHDst17TG-TKvhxAlB6ZIBtpF7djs6U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
